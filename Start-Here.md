@@ -1,9 +1,4 @@
-# Getting Started
-
-
-### Getting Help
-
-To get help, join the `sendyne-apollo.slack.com` slack workspace.
+This article provides an overview of what is included with the Sendyne development board and provides an overview of how to get set up.
 
 ### What's in the Box
 
