@@ -1,5 +1,3 @@
-# Hardware and Software Requirements
-
 This section provides a detailed overview of what hardware and software is needed to use this device.
 
 ### Hardware Requirements
